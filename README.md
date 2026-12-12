@@ -1,5 +1,7 @@
 # Jocker Version 2
 
+![Project banner](./assets/banner.svg)
+
 A creative agency website project (bilingual **Arabic/English**) for Joker/Jocker.
 
 ## Overview
